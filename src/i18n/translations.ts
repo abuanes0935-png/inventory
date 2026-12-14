@@ -149,7 +149,7 @@ export interface TranslationDictionary {
 
 export const translations: Record<Language, TranslationDictionary> = {
   en: {
-    appName: 'Mobile Shop Manager',
+    appName: 'ab mobil.com',
     demoBannerTitle: 'Temporary Local Demo Session',
     demoBannerBody:
       'You are previewing local sample data in browser memory. Sign in with Google to save real shop records to your cloud database.',
@@ -303,7 +303,7 @@ export const translations: Record<Language, TranslationDictionary> = {
       demoOnlyWarning: 'Local Demo Preview — Sign in with Google for persistent cloud storage',
     },
     login: {
-      heading: 'Sign in to Mobile Shop Manager',
+      heading: 'Sign in to ab mobil.com',
       subheading: 'Smartphones, Dual-SIM IMEI inventory, POS, and customer credit management.',
       emailLabel: 'Work Email',
       passwordLabel: 'Password',
@@ -317,7 +317,7 @@ export const translations: Record<Language, TranslationDictionary> = {
     },
   },
   am: {
-    appName: 'የሞባይል ሱቅ አስተዳዳሪ',
+    appName: 'ab mobil.com',
     demoBannerTitle: 'ጊዜያዊ የአሳሽ ሙከራ',
     demoBannerBody:
       'ጊዜያዊ የሙከራ መረጃ እያዩ ነው። መረጃዎን በቋሚነት ለማስቀመጥ በ Google ይግቡ።',
@@ -471,7 +471,7 @@ export const translations: Record<Language, TranslationDictionary> = {
       demoOnlyWarning: 'ጊዜያዊ የሙከራ ዕይታ — በቋሚነት ለማስቀመጥ በ Google ይግቡ',
     },
     login: {
-      heading: 'ወደ ሞባይል ሱቅ አስተዳዳሪ ይግቡ',
+      heading: 'ወደ ab mobil.com ይግቡ',
       subheading: 'ስማርትፎን፣ ባለሁለት ሲም IMEI ክምችት፣ የሽያጭ መስኮት እና የደንበኛ ብድር አስተዳደር።',
       emailLabel: 'የስራ ኢሜይል',
       passwordLabel: 'የይለፍ ቃል',

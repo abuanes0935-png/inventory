@@ -247,7 +247,7 @@ export async function initializeStarterWorkspace(
 
     batch.set(doc(db, 'shop_settings', `settings-${uid}`), {
       ownerId: uid,
-      shopName: 'Mobile Shop Manager',
+      shopName: 'ab mobil.com',
       tinNumber: '',
       phone: '',
       currency: 'ETB',
@@ -758,7 +758,7 @@ export async function saveShopSettingsDoc(uid: string, settings: ShopSettings): 
   try {
     await setDoc(doc(db, 'shop_settings', id), {
       ownerId: uid,
-      shopName: clampStr(settings.shopName, 120, 'Mobile Shop Manager'),
+      shopName: clampStr(settings.shopName, 120, 'ab mobil.com'),
       tinNumber: clampStr(settings.tinNumber, 40),
       phone: clampStr(settings.phone, 40),
       currency: 'ETB',

@@ -739,7 +739,7 @@ export const DEMO_USERS: AppUser[] = [
 ];
 
 export const DEFAULT_SHOP_SETTINGS: ShopSettings = {
-  shopName: 'Mobile Shop Manager',
+  shopName: 'ab mobil.com',
   tinNumber: '0048291044',
   phone: '+251 11 667 8890',
   currency: 'ETB',
